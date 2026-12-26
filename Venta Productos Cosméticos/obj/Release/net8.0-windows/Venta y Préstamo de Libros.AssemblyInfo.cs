@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Venta y Préstamo de Libros")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+45b1f3019fcffd75a74825c337de58a9aa5f8dd8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff1fd08ea5a562cfb742ea1a608ebfa7225c86bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Venta y Préstamo de Libros")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Venta y Préstamo de Libros")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
